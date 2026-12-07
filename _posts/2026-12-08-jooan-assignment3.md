@@ -108,4 +108,4 @@ Stewart, Spencer Dean, and Sanskriti Sinha. "Retrieving Information from Unstruc
 
 ## Generative AI Statement
 
-I used Claude (Opus 5.5) throughout this assignment: to draft the extraction prompt, to extract the five pages, to check every row against the scans with me, to write the code for cleaning, checking the geocoding, and preparing the map layers, and to help draft and edit this post from my own answers and decisions. All prompts, model outputs, and cleaning steps are recorded, and the choices of source, pages, columns, and interpretation are my own.
+I used Claude (Opus 5.5) throughout this assignment: to draft the extraction prompt, to extract the five pages, to write the code for cleaning, checking the geocoding, and preparing the map layers.
