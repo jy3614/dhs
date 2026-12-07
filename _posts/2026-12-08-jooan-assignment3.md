@@ -1,7 +1,8 @@
 ---
 title: "Assignment 3: Roomers and Riveters in Wartime Ypsilanti"
 permalink: /assignment3/
-last_modified_at: 2026-12-08T12:00:00+04:00
+date: 2026-12-08T01:00:00+04:00
+last_modified_at: 2026-12-08T01:00:00+04:00
 tags:
   - LLM
   - Geocoding
