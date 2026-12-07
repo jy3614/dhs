@@ -1,0 +1,26 @@
+variable,description,values,source_or_derivation
+person_id,Anonymous identifier for each entry (replaces the printed name),P001 to P211 in directory order,Created
+directory_page,Page number printed in the 1943 Polk directory,18 to 22,Printed
+pdf_page,Page number in the scanned PDF,22 to 26,Created
+gender_inferred,Gender guessed from the first name or the word Mrs (not printed in the source),F / M / unknown,Inferred by the researcher
+listed_as_mrs,Entry includes the word Mrs after the given name,TRUE / FALSE,Printed
+widow,Entry is marked wid (widow) followed by the late husband's name,TRUE / FALSE,Printed (abbreviation key)
+spouse_listed,A spouse's name is printed in parentheses (name removed for anonymity),TRUE / FALSE,Printed
+newcomer_1942,Entry begins with an asterisk: moved to Ypsilanti after January 1 1942 (per the directory preface),TRUE / FALSE,Printed (preface)
+occupation,Occupation with abbreviations expanded from the directory key; unknown abbreviations kept as printed,text; empty if none printed,Printed and expanded by LLM
+employer,Employer as printed without (WR); three employer names containing a surname replaced with a description,text; empty if none printed,Printed
+paid_bold_listing,Name printed in bold capitals (a paid business listing); the typography carried this meaning in the source,TRUE / FALSE,Printed (typography)
+willow_run,Entry contains (WR): Ford's Willow Run bomber plant (inferred from the directory's statistical overview; not in the key),TRUE / FALSE,Printed code with researcher interpretation
+ford_other_plant,Employer is Ford but without (WR) for example Ford (Generator),TRUE / FALSE,Derived
+military,Military service marker,USA (Army) / USN (Navy) / USMC (Marines); empty if none,Printed (abbreviation key)
+residence_type,h = householder; r = resides or rooms (not the head of household),h / r; empty if not printed,Printed (abbreviation key)
+r_household_link,"For residents coded r only: whether a householder (h) with the same surname is listed at the same address in this sample. Because every sampled surname begins with A, such a householder would also be in the sample. ""Likely lodger"" is an inference: a married daughter living with her parents, for example, would also appear here.",family (householder with same surname at this address) / likely lodger (no householder with same surname at this address); empty for h or no address,"Created (derived from residence_type, surname and address)"
+house_number,House number as printed (1/2 written as 1/2),text; empty for rural routes,Printed
+street,Street as printed with street type expanded (av = Avenue etc.); no street type added when none was printed,text,Printed and expanded by LLM
+unit,Apartment or unit number split out of the street column,text; empty if none,Printed
+city_if_not_ypsilanti,Place name when the address is outside Ypsilanti,text; empty if Ypsilanti,Printed
+geocodable_address,Address sent to Nominatim; Street added when no street type was printed (an assumption),text; empty if not geocoded,Created by researcher
+lat,Latitude from Nominatim (OpenStreetMap),decimal degrees; empty if not mapped,Geocoded
+long,Longitude from Nominatim (OpenStreetMap),decimal degrees; empty if not mapped,Geocoded
+geocode_status,Reliability of the location,matched / approximate (street level only) / rejected / failed (no match) / not attempted,Checked by researcher with Claude
+cleaning_notes,Every change made after extraction,text,Created
